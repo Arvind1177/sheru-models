@@ -1,0 +1,659 @@
+{
+  "schemaVersion": 10,
+  "packageType": "project-mode-tiles",
+  "projectName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh",
+  "generatedAt": "2026-12-31T09:14:14.348Z",
+  "tileCount": 4,
+  "coordinates": {
+    "body": "earth",
+    "projection": "eq",
+    "bounds": {
+      "north": 28.468977648245072,
+      "south": 28.43165013778163,
+      "east": 77.7583370041184,
+      "west": 77.67353742562523
+    },
+    "projectedBoundsMeters": null,
+    "selectionShape": {
+      "type": "rectangle",
+      "normalizedRing": null
+    },
+    "frameRotationDegrees": 0,
+    "frameRotationCenter": null,
+    "gridFit": {
+      "applied": false,
+      "reason": "rectangle_selection",
+      "summary": null
+    }
+  },
+  "projectSurfacePlan": {
+    "schemaVersion": 2,
+    "algorithmVersion": "project-surface-v2",
+    "planId": "surface-plan-1c11bc7c-1p8",
+    "projectFrameDigest": "frame-7327a0bb-1f",
+    "lattice": {
+      "originQ": [
+        0,
+        0
+      ],
+      "cellPitchQ": 13349,
+      "nx": 1199,
+      "ny": 600,
+      "processingHaloCells": 5
+    },
+    "sampling": {
+      "provider": "mapterhorn",
+      "zoom": 12,
+      "datasetRevision": null,
+      "configRevision": null,
+      "sourcePixelHalo": 1,
+      "rotationDegrees": 0,
+      "rotationCenter": {
+        "lat": 28.45031389301335,
+        "lng": 77.71593721487181
+      }
+    },
+    "elevation": {
+      "minMeters": 199.52979620543272,
+      "maxMeters": 216.85400642494562,
+      "terrainBaseZMm": 3.4299999999999997,
+      "reliefMm": 0.3342833612069144
+    },
+    "contour": {
+      "resolvedIntervalMeters": 17.324210219512906,
+      "coarseningSteps": 0,
+      "firstLevelIndex": 0,
+      "lastLevelIndex": 0,
+      "geometryAlgorithmVersion": "contour-v1"
+    },
+    "pieceCount": 4,
+    "pieces": [
+      {
+        "chunkIndex": 0,
+        "placementOriginQ": [
+          0,
+          0
+        ],
+        "meshWindow": {
+          "cellX": 0,
+          "cellY": 0,
+          "cellWidth": 600,
+          "cellHeight": 300
+        },
+        "sampleWindow": {
+          "cellX": 0,
+          "cellY": 0,
+          "cellWidth": 605,
+          "cellHeight": 305
+        },
+        "seamIds": [
+          "seam-19f3fb0b-r",
+          "seam-d99d3c06-r"
+        ],
+        "seamSpans": [],
+        "preflightDigest": "preflight-ae0d7b16-as"
+      },
+      {
+        "chunkIndex": 1,
+        "placementOriginQ": [
+          8000000,
+          0
+        ],
+        "meshWindow": {
+          "cellX": 599,
+          "cellY": 0,
+          "cellWidth": 600,
+          "cellHeight": 300
+        },
+        "sampleWindow": {
+          "cellX": 594,
+          "cellY": 0,
+          "cellWidth": 605,
+          "cellHeight": 305
+        },
+        "seamIds": [
+          "seam-140aa078-y",
+          "seam-d99d3c06-r"
+        ],
+        "seamSpans": [],
+        "preflightDigest": "preflight-0b20b7ee-av"
+      },
+      {
+        "chunkIndex": 2,
+        "placementOriginQ": [
+          0,
+          4004478
+        ],
+        "meshWindow": {
+          "cellX": 0,
+          "cellY": 299,
+          "cellWidth": 600,
+          "cellHeight": 301
+        },
+        "sampleWindow": {
+          "cellX": 0,
+          "cellY": 294,
+          "cellWidth": 605,
+          "cellHeight": 306
+        },
+        "seamIds": [
+          "seam-19f3fb0b-r",
+          "seam-3b23ef6a-x"
+        ],
+        "seamSpans": [],
+        "preflightDigest": "preflight-c08ed080-b9"
+      },
+      {
+        "chunkIndex": 3,
+        "placementOriginQ": [
+          8000000,
+          4004478
+        ],
+        "meshWindow": {
+          "cellX": 599,
+          "cellY": 299,
+          "cellWidth": 600,
+          "cellHeight": 301
+        },
+        "sampleWindow": {
+          "cellX": 594,
+          "cellY": 294,
+          "cellWidth": 605,
+          "cellHeight": 306
+        },
+        "seamIds": [
+          "seam-140aa078-y",
+          "seam-3b23ef6a-x"
+        ],
+        "seamSpans": [],
+        "preflightDigest": "preflight-5da18923-bb"
+      }
+    ]
+  },
+  "layout": {
+    "legacy": false,
+    "schemaVersion": 4,
+    "pattern": "grid",
+    "forceMultiTile": true,
+    "buildPlateSizeMm": 256,
+    "maxTileWidthMm": 246,
+    "maxTileHeightMm": 246,
+    "hexDiameterMm": 246,
+    "gridSplit": "squarest",
+    "connections": {
+      "schemaVersion": 1,
+      "type": "none"
+    },
+    "gridFit": "auto",
+    "gridRotationDegrees": 0,
+    "splitRequired": true,
+    "forcedByArea": true,
+    "forcedByTileSize": false,
+    "forcedByBuildPlate": false,
+    "hexRadiusMeters": null,
+    "rows": 2,
+    "cols": 2,
+    "pieceEstimate": 4,
+    "sizing": {
+      "inputMode": "size",
+      "targetLongestSideMm": 160,
+      "scaleDenominator": 51824.92528782964,
+      "mmPerMeter": 0.01929573452245451,
+      "printedWidthMm": 160,
+      "printedHeightMm": 80.08956111076441,
+      "frameWidthMm": 160,
+      "frameHeightMm": 80.08956111076441,
+      "fitWidthMm": 160,
+      "fitHeightMm": 80.08956111076441
+    },
+    "puzzleBoundsAreaFactor": null
+  },
+  "chunks": [
+    {
+      "chunkIndex": 0,
+      "targetKey": "local-chunk:0",
+      "row": 1,
+      "col": 1,
+      "layoutId": "row-0-col-0",
+      "projectRing": [
+        {
+          "u": 0,
+          "v": 0
+        },
+        {
+          "u": 0.5,
+          "v": 0
+        },
+        {
+          "u": 0.5,
+          "v": 0.5
+        },
+        {
+          "u": 0,
+          "v": 0.5
+        }
+      ],
+      "layout": {
+        "pattern": "grid",
+        "cellId": "row-0-col-0",
+        "componentIndex": 0,
+        "row": 0,
+        "col": 0
+      },
+      "bounds": {
+        "north": 28.468977648245072,
+        "south": 28.45031389301335,
+        "west": 77.67353742562523,
+        "east": 77.71593721487181
+      },
+      "fetchBounds": {
+        "north": 28.47032662879066,
+        "south": 28.448964912467765,
+        "west": 77.67200301625586,
+        "east": 77.71747162424118
+      },
+      "projectedBoundsMeters": null,
+      "projectedFetchBoundsMeters": null,
+      "projectCellBounds": {
+        "u0": 0,
+        "u1": 0.5,
+        "v0": 0,
+        "v1": 0.5
+      },
+      "selectionShape": {
+        "type": "rectangle",
+        "normalizedRing": null
+      },
+      "path": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 001.3mf",
+      "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 001.3mf",
+      "contentType": "model/3mf",
+      "sizeBytes": 3994902,
+      "generatedAt": "2026-12-31T09:11:14.038Z",
+      "extraFiles": [],
+      "previewPath": "previews/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 001.png",
+      "pieceFile": true,
+      "plates": [
+        {
+          "plateIndex": 1,
+          "path": "plates/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+          "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+          "itemIndex": 0,
+          "wrapperId": 54
+        }
+      ],
+      "sourceManifestExportId": "client-f71c7438-ec5f-4947-856f-6bd264066a6f",
+      "commercialUseDecision": "commercial-use-with-source-attribution"
+    },
+    {
+      "chunkIndex": 1,
+      "targetKey": "local-chunk:1",
+      "row": 1,
+      "col": 2,
+      "layoutId": "row-0-col-1",
+      "projectRing": [
+        {
+          "u": 0.5,
+          "v": 0
+        },
+        {
+          "u": 1,
+          "v": 0
+        },
+        {
+          "u": 1,
+          "v": 0.5
+        },
+        {
+          "u": 0.5,
+          "v": 0.5
+        }
+      ],
+      "layout": {
+        "pattern": "grid",
+        "cellId": "row-0-col-1",
+        "componentIndex": 0,
+        "row": 0,
+        "col": 1
+      },
+      "bounds": {
+        "north": 28.468977648245072,
+        "south": 28.45031389301335,
+        "west": 77.71593721487181,
+        "east": 77.7583370041184
+      },
+      "fetchBounds": {
+        "north": 28.47032662879066,
+        "south": 28.448964912467765,
+        "west": 77.71440280550244,
+        "east": 77.75987141348777
+      },
+      "projectedBoundsMeters": null,
+      "projectedFetchBoundsMeters": null,
+      "projectCellBounds": {
+        "u0": 0.5,
+        "u1": 1,
+        "v0": 0,
+        "v1": 0.5
+      },
+      "selectionShape": {
+        "type": "rectangle",
+        "normalizedRing": null
+      },
+      "path": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 002.3mf",
+      "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 002.3mf",
+      "contentType": "model/3mf",
+      "sizeBytes": 2504917,
+      "generatedAt": "2026-12-31T09:12:13.972Z",
+      "extraFiles": [],
+      "previewPath": "previews/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 002.png",
+      "pieceFile": true,
+      "plates": [
+        {
+          "plateIndex": 1,
+          "path": "plates/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+          "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+          "itemIndex": 0,
+          "wrapperId": 55
+        }
+      ],
+      "sourceManifestExportId": "client-a1fbca10-eef8-417c-b495-244912faa914",
+      "commercialUseDecision": "commercial-use-with-source-attribution"
+    },
+    {
+      "chunkIndex": 2,
+      "targetKey": "local-chunk:2",
+      "row": 2,
+      "col": 1,
+      "layoutId": "row-1-col-0",
+      "projectRing": [
+        {
+          "u": 0,
+          "v": 0.5
+        },
+        {
+          "u": 0.5,
+          "v": 0.5
+        },
+        {
+          "u": 0.5,
+          "v": 1
+        },
+        {
+          "u": 0,
+          "v": 1
+        }
+      ],
+      "layout": {
+        "pattern": "grid",
+        "cellId": "row-1-col-0",
+        "componentIndex": 0,
+        "row": 1,
+        "col": 0
+      },
+      "bounds": {
+        "north": 28.45031389301335,
+        "south": 28.43165013778163,
+        "west": 77.67353742562523,
+        "east": 77.71593721487181
+      },
+      "fetchBounds": {
+        "north": 28.451662873558938,
+        "south": 28.430301157236045,
+        "west": 77.67200328705363,
+        "east": 77.71747135344341
+      },
+      "projectedBoundsMeters": null,
+      "projectedFetchBoundsMeters": null,
+      "projectCellBounds": {
+        "u0": 0,
+        "u1": 0.5,
+        "v0": 0.5,
+        "v1": 1
+      },
+      "selectionShape": {
+        "type": "rectangle",
+        "normalizedRing": null
+      },
+      "path": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 003.3mf",
+      "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 003.3mf",
+      "contentType": "model/3mf",
+      "sizeBytes": 3187434,
+      "generatedAt": "2026-12-31T09:13:08.426Z",
+      "extraFiles": [],
+      "previewPath": "previews/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 003.png",
+      "pieceFile": true,
+      "plates": [
+        {
+          "plateIndex": 1,
+          "path": "plates/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+          "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+          "itemIndex": 0,
+          "wrapperId": 56
+        }
+      ],
+      "sourceManifestExportId": "client-68a8c63d-7a98-4212-bfd8-57a4d357a76d",
+      "commercialUseDecision": "commercial-use-with-source-attribution"
+    },
+    {
+      "chunkIndex": 3,
+      "targetKey": "local-chunk:3",
+      "row": 2,
+      "col": 2,
+      "layoutId": "row-1-col-1",
+      "projectRing": [
+        {
+          "u": 0.5,
+          "v": 0.5
+        },
+        {
+          "u": 1,
+          "v": 0.5
+        },
+        {
+          "u": 1,
+          "v": 1
+        },
+        {
+          "u": 0.5,
+          "v": 1
+        }
+      ],
+      "layout": {
+        "pattern": "grid",
+        "cellId": "row-1-col-1",
+        "componentIndex": 0,
+        "row": 1,
+        "col": 1
+      },
+      "bounds": {
+        "north": 28.45031389301335,
+        "south": 28.43165013778163,
+        "west": 77.71593721487181,
+        "east": 77.7583370041184
+      },
+      "fetchBounds": {
+        "north": 28.451662873558938,
+        "south": 28.430301157236045,
+        "west": 77.71440307630021,
+        "east": 77.75987114269
+      },
+      "projectedBoundsMeters": null,
+      "projectedFetchBoundsMeters": null,
+      "projectCellBounds": {
+        "u0": 0.5,
+        "u1": 1,
+        "v0": 0.5,
+        "v1": 1
+      },
+      "selectionShape": {
+        "type": "rectangle",
+        "normalizedRing": null
+      },
+      "path": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 004.3mf",
+      "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 004.3mf",
+      "contentType": "model/3mf",
+      "sizeBytes": 2216028,
+      "generatedAt": "2026-12-31T09:13:31.746Z",
+      "extraFiles": [],
+      "previewPath": "previews/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 004.png",
+      "pieceFile": true,
+      "plates": [
+        {
+          "plateIndex": 1,
+          "path": "plates/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+          "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+          "itemIndex": 0,
+          "wrapperId": 57
+        }
+      ],
+      "sourceManifestExportId": "client-bb1367e2-f69d-488d-b308-5fae3a8b6d16",
+      "commercialUseDecision": "commercial-use-with-source-attribution"
+    }
+  ],
+  "termsAcceptance": {
+    "version": "2026-11-service-output-v12",
+    "acceptedAt": "2026-12-31T09:05:03.132Z",
+    "documentHashAlgorithm": "SHA-256",
+    "documentHash": "1c33ef6d02ef0da1cdb170ed9384aef20306126646e655cf99379b93eea89059",
+    "archiveUrl": "https://miniskyline.com/legal/2026-11-service-output-v12.txt",
+    "locale": "en",
+    "interface": "export-modal"
+  },
+  "outputUse": {
+    "commercialUseDecision": "commercial-use-with-source-attribution",
+    "commercialUseDecisionLabel": "Commercial use with source attribution",
+    "requiredAttribution": "Created with Mini Skyline — https://miniskyline.com",
+    "rightsSummary": {
+      "commercialUse": "allowed-with-conditions",
+      "publicSharing": "allowed-with-conditions",
+      "attribution": "required",
+      "shareAlike": [
+        "ODbL-1.0 database rules"
+      ],
+      "unverifiedSources": []
+    },
+    "attributionPackage": {
+      "attributionPath": "MiniSkyline-Attribution.txt",
+      "sourceManifestPath": "MiniSkyline-Sources.json",
+      "licenseBundlePath": "MiniSkyline-License-Bundle.txt"
+    }
+  },
+  "customLines": {
+    "scope": "enabled-project-sources",
+    "lines": 0,
+    "points": 0,
+    "distanceMeters": 0
+  },
+  "terrainPaint": {
+    "scope": "enabled-project-sources",
+    "operations": 0,
+    "points": 0,
+    "terrainKeys": []
+  },
+  "mapText": {
+    "scope": "emitted-project-geometry",
+    "labelCount": 0,
+    "characterCount": 0,
+    "glyphCount": 0,
+    "logicalPartCount": 0,
+    "tilePartCount": 0
+  },
+  "connections": {
+    "schemaVersion": 1,
+    "type": "none"
+  },
+  "plateFiles": {
+    "schemaVersion": 1,
+    "enabled": true,
+    "includePieceFiles": true,
+    "plateSizeMm": 256,
+    "committedPlateSizeMm": 256,
+    "filePlateSizeMm": 256,
+    "plateSizeSource": "committedBuildPlate",
+    "marginMm": 5,
+    "spacingMm": 5,
+    "footprintSource": "exactVertexScan",
+    "plateCount": 1,
+    "packedPieceCount": 4,
+    "fallbackPieceCount": 0,
+    "pieceCount": 4
+  },
+  "plates": [
+    {
+      "plateIndex": 1,
+      "path": "plates/delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+      "fileName": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Plate 01 (pieces 001-004).3mf",
+      "contentType": "model/3mf",
+      "sizeBytes": 12266412,
+      "modelBytes": 121818290,
+      "paletteSize": 32,
+      "objectCount": 53,
+      "solo": false,
+      "pieceNumbers": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "pieces": [
+        {
+          "chunkIndex": 0,
+          "pieceNumber": 1,
+          "itemIndex": 0,
+          "name": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 001",
+          "wrapperId": 54,
+          "xMm": 5,
+          "yMm": 5,
+          "widthMm": 88.45,
+          "depthMm": 45.78,
+          "rotationDegrees": 0,
+          "transform": "1 0 0 0 1 0 0 0 1 47.55 27.65 0"
+        },
+        {
+          "chunkIndex": 1,
+          "pieceNumber": 2,
+          "itemIndex": 0,
+          "name": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 002",
+          "wrapperId": 55,
+          "xMm": 98.45,
+          "yMm": 5,
+          "widthMm": 84.47,
+          "depthMm": 44.48,
+          "rotationDegrees": 0,
+          "transform": "1 0 0 0 1 0 0 0 1 140.65 27.44 0"
+        },
+        {
+          "chunkIndex": 2,
+          "pieceNumber": 3,
+          "itemIndex": 0,
+          "name": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 003",
+          "wrapperId": 56,
+          "xMm": 187.92,
+          "yMm": 5,
+          "widthMm": 45.15,
+          "depthMm": 85.32,
+          "rotationDegrees": 90,
+          "transform": "0 1 0 -1 0 0 0 0 1 210.81 47.69 0"
+        },
+        {
+          "chunkIndex": 3,
+          "pieceNumber": 4,
+          "itemIndex": 0,
+          "name": "delhivery-courier-and-cargo-203205-sikandrabad-uttar-pradesh Tile 004",
+          "wrapperId": 57,
+          "xMm": 98.45,
+          "yMm": 54.48,
+          "widthMm": 84.41,
+          "depthMm": 45.81,
+          "rotationDegrees": 0,
+          "transform": "1 0 0 0 1 0 0 0 1 140.82 77.82 0"
+        }
+      ]
+    }
+  ],
+  "plateFallbacks": [],
+  "assemblySheet": {
+    "path": "assembly-sheet.svg",
+    "contentType": "image/svg+xml"
+  }
+}
